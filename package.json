@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "@primeuix/themes": "^1.2.1",
-    "@tailwindcss/postcss": "^4.1.11",
-    "@tailwindcss/vite": "^4.1.11",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/vite": "^4.3.5",
     "axios": "^1.11.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
